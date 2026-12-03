@@ -1,10 +1,15 @@
-# DaShan V2.0 桌宠机器人系统
+# DaShan 桌宠机器人（已归档）
 
-> 工程级AI桌面宠物机器人系统，支持LangGraph Agent、RAG知识库、行为树、实时语音、Web仪表板、多模态融合、BLE/OTA和插件系统
+> **状态：已归档，不再维护。** 这是个个人硬件实验项目，2026 年 2 月做了 8 天。
+> 下面列出的 V2.0 模块里，Agent / RAG / 行为树 / 多模态 / BLE / OTA 属于**规划与骨架**，
+> 没有完成实机验证；能跑的只是语音、视觉、串口协议与状态机这几块。
+> 保留它是因为硬件部分（ESP32-S3 + 舵机 + OLED）确实打通过，代码与接线记录还有参考价值。
+> 桌宠方向的后续工作在 [robot-forge-dsh](https://github.com/yry1816186-pixel/robot-forge-dsh)，
+> 那一版的重点是「怎么证明一个机器人项目真的做完了」。
 
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Status](https://img.shields.io/badge/status-v2.0%20Release-brightgreen)]()
+[![Status](https://img.shields.io/badge/status-archived-lightgrey)]()
 
 ## V2.0 新特性
 
@@ -136,7 +141,7 @@
 
 1. 克隆仓库
 ```bash
-git clone https://github.com/yourusername/DaShan.git
+git clone https://github.com/yry1816186-pixel/DaShan.git
 cd DaShan
 ```
 
@@ -336,8 +341,8 @@ def build_new_feature_frame(self, param1, param2):
 
 ## 联系方式
 
-- 项目主页: [https://github.com/yourusername/DaShan](https://github.com/yourusername/DaShan)
-- 问题反馈: [Issues](https://github.com/yourusername/DaShan/issues)
+- 项目主页: [https://github.com/yry1816186-pixel/DaShan](https://github.com/yry1816186-pixel/DaShan)
+- 问题反馈: [Issues](https://github.com/yry1816186-pixel/DaShan/issues)
 
 ---
 
